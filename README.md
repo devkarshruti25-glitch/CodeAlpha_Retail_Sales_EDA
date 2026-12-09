@@ -32,10 +32,15 @@ The project focuses on analyzing retail sales data using Python to identify sale
 
 - Dataset: Retail Sales Dataset
 - Source: Kaggle
+- Author: Mohammad Talib
+- License: CC0 (Public Domain)
+- Dataset Type: Synthetic Retail Sales Data
 - Total Records: 1,000
 - Original Columns: 9
 - Missing Values: 0
 - Duplicate Records: 0
+
+[Original Kaggle Dataset](https://www.kaggle.com/datasets/mohammadtalib786/retail-sales-dataset)
 
 ### Dataset Columns
 
@@ -126,7 +131,11 @@ The results indicate insufficient statistical evidence of a difference in averag
 - The currency of sales amounts is not specified.
 - Profit and operating cost information are unavailable.
 - Correlation does not imply causation.
-
+- The dataset is synthetic and does not represent
+  actual retail business transactions. Therefore,
+  the findings are intended for educational and
+  analytical demonstration purposes.
+  
 ## 📝 Conclusion
 
 This project demonstrates the application of exploratory data analysis, statistical analysis and data visualization techniques to extract meaningful insights from retail sales data and support data-driven business decisions.
